@@ -54,13 +54,3 @@ def main():
 
 if __name__ == '__main__':
     sys.exit(main())
-# tweak 1
-# init base64 tool
-# add encoding logic
-// small tweak
-// debug session
-// improve behavior
-// adjust logic
-// small tweak
-// fix edge case @ 1777969616
-// improve behavior
